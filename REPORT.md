@@ -1,6 +1,7 @@
 # Technical Report: Guided Project Planner
 
 **Jyothika Battula**
+
 Full Stack Developer Intern Application
 
 ## 1. Problem Statement
